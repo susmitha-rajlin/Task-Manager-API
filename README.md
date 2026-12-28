@@ -85,3 +85,14 @@ SQLite is used to store task information persistently.
 ## Project Status
 
 Core API development and testing completed.
+## Project Features
+
+- Create, view, update, and delete tasks.
+- Filter tasks by status and priority.
+- Validate task inputs using Pydantic.
+- Store task data in SQLite.
+- Handle HTTP errors.
+- Log application events.
+- Support asynchronous API operations.
+- Test endpoints using Pytest.
+- Format and check code using Ruff.
